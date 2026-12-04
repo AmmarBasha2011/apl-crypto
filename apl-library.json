@@ -1,0 +1,20 @@
+{
+  "name": "crypto",
+  "package": "crypto",
+  "version": "1.0.0",
+  "title": "مكتبة crypto — مكتبة crypto للغة APL للغة APL",
+  "description": "مكتبة crypto للغة APL. كلمات عربية للغة APL تلف حزمة crypto.",
+  "entry": "crypto_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "crypto"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "crypto"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-crypto"
+}
