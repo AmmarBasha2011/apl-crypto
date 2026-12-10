@@ -3,7 +3,7 @@
  "package": "crypto",
  "version": "1.0.0",
  "title": "مكتبة crypto للغة APL",
- "description": "مكتبة crypto للغة APL. كلمات عربية للغة APL تلف حزمة crypto.",
+ "description": "تشفير الملفات وفكّها بـ GPG بأسماء عربية: حزم الملفات وإزالة الأرشيفات.",
  "entry": "crypto_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
